@@ -15,5 +15,5 @@
 <text x="26" y="98" font-size="14" style="fill:#c9d1d9">Barista simulation game for Android, built</text><text x="26" y="117" font-size="14" style="fill:#c9d1d9">in Godot 4. Grand Finale, UMPSA × HUAWEI</text><text x="26" y="136" font-size="14" style="fill:#c9d1d9">GameCenter 2026.</text>
 <g transform="translate(392,36)"><ellipse rx="26" ry="8" fill="none" stroke="#ffffff55" stroke-width="2"/><circle r="15" fill="#355570" stroke="#ffffff33"/>
 <text text-anchor="middle" dy="4.3" font-size="12.0" font-weight="700" class="mono" style="fill:#ffffff">GD</text></g>
-<text x="26" y="168" font-size="12" class="mono muted">★ 0   ⑂ 0   GDScript</text>
+<text x="26" y="168" font-size="12" class="mono muted">★ 0   ⑂ 1   GDScript</text>
 </svg>
